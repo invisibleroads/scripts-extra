@@ -27,6 +27,7 @@ set-brightness
 sort-music.py
 sort-music.sh
 sort-photos.py
+stop-watch.py
 transfer
 update-submodules
 "
